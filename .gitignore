@@ -1,0 +1,4 @@
+.env
+fidel-data/
+node_modules/
+mcp.json
