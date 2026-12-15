@@ -1,0 +1,16 @@
+{
+  "description": "Free open-source AI agent specialized in Amharic and English. Bring your own API key or run a local model.",
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "Apache-2.0",
+  "name": "fidel-agent",
+  "scripts": {
+    "start": "node src/server.js",
+    "cli": "node src/index.js",
+    "test": "node src/index.js --self-test",
+    "eval": "node scripts/eval.js"
+  },
+  "type": "module",
+  "version": "0.5.0"
+}
